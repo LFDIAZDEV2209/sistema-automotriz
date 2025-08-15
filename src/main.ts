@@ -18,8 +18,8 @@ import { ParametersMenuComponent } from './app/components/parameters/parameters-
 import { InventoryMenuComponent } from './app/components/inventory/inventory-menu.component';
 import { InventoryMovementsMenuComponent } from './app/components/inventory/inventory-movements-menu.component';
 import { WorkOrdersMenuComponent } from './app/components/work-orders/work-orders-menu.component';
-import { EmployeesMenuComponent } from './app/components/employees/employees-menu.component';
-import { AddEmployeeComponent } from './app/components/employees/add-employee.component';
+import { EmployeesMenuComponent } from './app/components/employees/employees-menu/employees-menu.component';
+import { AddEmployeeComponent } from './app/components/employees/add-employee/add-employee.component';
 import { ServicesMenuComponent } from './app/components/services/services-menu.component';
 import { ReportsMenuComponent } from './app/components/reports/reports-menu.component';
 
