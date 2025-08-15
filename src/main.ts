@@ -8,8 +8,8 @@ import { RegisterComponent } from './app/components/auth/register/register.compo
 import { ProfileComponent } from './app/components/auth/profile/profile.component';
 import { DashboardComponent } from './app/components/dashboard/dashboard.component';
 import { WorkOrdersComponent } from './app/components/work-orders/work-orders.component';
-import { ClientsComponent } from './app/components/clients/clients.component';
-import { AddClientComponent } from './app/components/clients/add-client.component';
+import { ClientsComponent } from './app/components/clients/clients/clients.component';
+import { AddClientComponent } from './app/components/clients/add-client/add-client.component';
 import { VehiclesComponent } from './app/components/vehicles/vehicles.component';
 import { ParameterListComponent } from './app/components/parameters/parameter-list.component';
 import { ParameterAddComponent } from './app/components/parameters/parameter-add.component';
