@@ -1,0 +1,40 @@
+<div class="header">
+  <h1>Work Orders</h1>
+</div>
+
+<div class="work-orders-container">
+  <div class="filters">
+    <div class="form-group">
+      <label>Filter Status</label>
+      <select (change)="filterOrders($event)">
+        <option value="all">All Orders</option>
+        <option value="active">Active</option>
+        <option value="pending">Pending</option>
+        <option value="completed">Completed</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="work-orders-grid">
+    @for (order of filteredOrders; track order.id) {
+      <div class="dashboard-card work-order-card">
+        <div class="work-order-header">
+          <h3>Order #{{order.id}}</h3>
+          <span class="status" [class]="'status-' + order.status.toLowerCase()">
+            {{order.status}}
+          </span>
+        </div>
+        <div class="work-order-details">
+          <p><strong>Customer:</strong> {{order.customer}}</p>
+          <p><strong>Vehicle:</strong> {{order.vehicle}}</p>
+          <p><strong>Service:</strong> {{order.service}}</p>
+          <p><strong>Date:</strong> {{order.date}}</p>
+        </div>
+        <button class="btn btn-primary">
+          <span class="material-icons">edit</span>
+          Update Status
+        </button>
+      </div>
+    }
+  </div>
+</div>

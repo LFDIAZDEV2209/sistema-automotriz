@@ -7,7 +7,7 @@ import { LoginComponent } from './app/components/auth/login/login.component';
 import { RegisterComponent } from './app/components/auth/register/register.component';
 import { ProfileComponent } from './app/components/auth/profile/profile.component';
 import { DashboardComponent } from './app/components/dashboard/dashboard.component';
-import { WorkOrdersComponent } from './app/components/work-orders/work-orders.component';
+import { WorkOrdersComponent } from './app/components/work-orders/work-orders/work-orders.component';
 import { ClientsComponent } from './app/components/clients/clients/clients.component';
 import { AddClientComponent } from './app/components/clients/add-client/add-client.component';
 import { VehiclesComponent } from './app/components/vehicles/vehicles.component';
@@ -17,7 +17,7 @@ import { CustomersMenuComponent } from './app/components/customers/customers-men
 import { ParametersMenuComponent } from './app/components/parameters/parameters-menu/parameters-menu.component';
 import { InventoryMenuComponent } from './app/components/inventory/inventory-menu/inventory-menu.component';
 import { InventoryMovementsMenuComponent } from './app/components/inventory/inventory-movements-menu/inventory-movements-menu.component';
-import { WorkOrdersMenuComponent } from './app/components/work-orders/work-orders-menu.component';
+import { WorkOrdersMenuComponent } from './app/components/work-orders/work-orders-menu/work-orders-menu.component';
 import { EmployeesMenuComponent } from './app/components/employees/employees-menu/employees-menu.component';
 import { AddEmployeeComponent } from './app/components/employees/add-employee/add-employee.component';
 import { ServicesMenuComponent } from './app/components/services/services-menu.component';
