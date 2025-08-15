@@ -1,0 +1,29 @@
+<div class="header">
+  <h1>
+    <span class="material-icons">{{parameterType?.icon}}</span>
+    Add {{(parameterType?.title ?? '').slice(0, -1)}}
+  </h1>
+</div>
+
+<div class="dashboard-card">
+  <form (ngSubmit)="addParameter()">
+    <div class="form-group">
+      <label>Name</label>
+      <input type="text" [(ngModel)]="newParameter.name" name="name" required>
+    </div>
+    <div class="form-group">
+      <label>Description</label>
+      <input type="text" [(ngModel)]="newParameter.description" name="description">
+    </div>
+    <div class="button-group">
+      <button type="submit" class="btn btn-primary">
+        <span class="material-icons">save</span>
+        Save
+      </button>
+      <button type="button" class="btn btn-secondary" (click)="cancel()">
+        <span class="material-icons">close</span>
+        Cancel
+      </button>
+    </div>
+  </form>
+</div>

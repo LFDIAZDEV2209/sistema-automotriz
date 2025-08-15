@@ -1,0 +1,17 @@
+<div class="header">
+  <h1>
+    <span class="material-icons">settings</span>
+    Parameters
+  </h1>
+</div>
+
+<div class="dashboard-grid" style="grid-template-columns: repeat(2, 1fr);">
+  @for (paramType of parameterTypes; track paramType.type) {
+    <div class="dashboard-card" [routerLink]="['/parameters', paramType.type]" routerLinkActive="active">
+      <h3>
+        <span class="material-icons">{{paramType.icon}}</span>
+        {{paramType.title}}
+      </h3>
+    </div>
+  }
+</div>

@@ -11,10 +11,10 @@ import { WorkOrdersComponent } from './app/components/work-orders/work-orders.co
 import { ClientsComponent } from './app/components/clients/clients/clients.component';
 import { AddClientComponent } from './app/components/clients/add-client/add-client.component';
 import { VehiclesComponent } from './app/components/vehicles/vehicles.component';
-import { ParameterListComponent } from './app/components/parameters/parameter-list.component';
-import { ParameterAddComponent } from './app/components/parameters/parameter-add.component';
+import { ParameterListComponent } from './app/components/parameters/parameter-list/parameter-list.component';
+import { ParameterAddComponent } from './app/components/parameters/parameter-add/parameter-add.component';
 import { CustomersMenuComponent } from './app/components/customers/customers-menu.component';
-import { ParametersMenuComponent } from './app/components/parameters/parameters-menu.component';
+import { ParametersMenuComponent } from './app/components/parameters/parameters-menu/parameters-menu.component';
 import { InventoryMenuComponent } from './app/components/inventory/inventory-menu/inventory-menu.component';
 import { InventoryMovementsMenuComponent } from './app/components/inventory/inventory-movements-menu/inventory-movements-menu.component';
 import { WorkOrdersMenuComponent } from './app/components/work-orders/work-orders-menu.component';
